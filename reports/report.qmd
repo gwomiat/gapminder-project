@@ -1,0 +1,36 @@
+---
+title: "Economic Development Analysis"
+format: docx
+---
+
+## Load Data
+
+```{r}
+library(data.table)
+
+dt <- fread("../data/cleaned/gapminder_clean.csv")
+summary(dt)
+
+library(ggplot2)
+
+ggplot(dt, aes(x = gdpPercap, y = lifeExp)) +
+  geom_point(alpha = 0.4) +
+  scale_x_log10()
+  
+  library(fixest)
+
+model <- readRDS("../outputs/model.rds")
+etable(model)
+
+
+---
+
+# 7) Run everything
+
+In Cursor terminal:
+
+```bash
+Rscript scripts/01_import.R
+Rscript scripts/02_clean.R
+Rscript scripts/03_analysis.R
+quarto render reports/report.qmd
