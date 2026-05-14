@@ -22,7 +22,6 @@ ggplot(dt, aes(x = gdpPercap, y = lifeExp)) +
 model <- readRDS("../outputs/model.rds")
 etable(model)
 
-
 ---
 
 # 7) Run everything

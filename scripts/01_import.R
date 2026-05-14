@@ -1,9 +1,9 @@
-install.packages(c(
-  "data.table",
-  "gapminder",
-  "fixest",
-  "ggplot2"
-))
+# install.packages(c(
+#   "data.table",
+#   "gapminder",
+#   "fixest",
+#   "ggplot2"
+# ))
 
 library(data.table)
 library(gapminder)
